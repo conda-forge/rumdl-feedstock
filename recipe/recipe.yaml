@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.11"
+  version: "0.4.0"
 
 package:
   name: rumdl
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/rvben/rumdl/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: b3199ecffb8d3126bff89c7ac18674db4e306e14bfb12d8a205b19dd4d5b6d72
+  sha256: a74f068e82d3f3d5e78135800fa1c7a781ff9e6349a6eaaa7b63449e767e6743
 
 build:
   number: 0
